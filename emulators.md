@@ -5,7 +5,7 @@
 |*neogeo pocket/color|beetle neopop? race?|retroarch|
 |*dosbox|pure? svn? standalone?|?|
 |*quake|retroarch? standalone?|?|
-|*flashback|retroarch? standalone?|?|
+|*flashback|reminiscence|retroarch|
 |*dreamcast|redream? flycast?|google play|
 |------|--------|------|
 |pokemon mini|pokemini|retroarch|
