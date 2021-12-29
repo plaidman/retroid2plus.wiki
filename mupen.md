@@ -1,1 +1,2 @@
-config for cleaning up yoshi's story
+- https://mupen64plus.org/wiki/index.php?title=GameCompatibility
+- yoshi's story needs a special config
