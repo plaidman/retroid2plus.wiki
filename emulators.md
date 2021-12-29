@@ -1,0 +1,35 @@
+|*arcade|final burn neo? mame? 2003?|retroarch|
+|*neogeo pocket/color|beetle neopop? race?|retroarch|
+|*dosbox|pure? svn? standalone?|?|
+|*quake|retroarch? standalone?|?|
+|*flashback|retroarch? standalone?|?|
+|pokemon mini|pokemini|retroarch|
+|gameboy/color|gambatte|retroarch|
+|gb advance|mgba|retroarch|
+|virtual boy|beetle vb|retroarch|
+|nes|fceumm|retroarch|
+|snes|snes9x|retroarch|
+|gamegear|genesis plus gx|retroarch|
+|genesis|genesis plus gx|retroarch|
+|sega cd|genesis plus gx|retroarch|
+|32x|picodrive|retroarch|
+|pc engine|beetle pce fast|retroarch|
+|wswan/color|beetle cygne|retroarch|
+|*dreamcast|redream? flycast?|google play|
+|3ds|citra|github|
+|gamecube|dolphin mmjr2|setup wizard|
+|n64|||
+|nds|drastic|google play|
+|psx|duckstation|google play|
+|psp|ppsspp|google play|
+|ps2|aether|?|
+|saturn|yaba sanshiro 2|?|
+|scummvm|scummvm|?|
+|diablo|||
+|BOR|||
+|xcom|||
+|doom|||
+|exagear|||
+|morrowind|||
+|pico 8|||
+|rpg maker|||
