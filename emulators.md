@@ -1,7 +1,7 @@
 |system|emulator|source|
 |------|--------|------|
 |*saturn|yaba sanshiro 2|?|
-|*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases)|
+|*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases) (27th dec 2021|
 |*n64|||
 |*arcade|final burn neo? mame? 2003?|retroarch|
 |*neogeo pocket/color|beetle neopop? race?|retroarch|
