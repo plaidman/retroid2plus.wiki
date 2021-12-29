@@ -1,8 +1,8 @@
 |system|emulator|source|
 |------|--------|------|
-|*saturn|yaba sanshiro 2|google play|
+|saturn|yaba sanshiro 2|google play|
 |*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases) (dec 27th)|
-|*n64|||
+|*n64|m64plus fz|google play|
 |*arcade|final burn neo? mame? 2003?|retroarch|
 |*neogeo pocket/color|beetle neopop? race?|retroarch|
 |*dosbox|pure? svn? standalone?|?|
