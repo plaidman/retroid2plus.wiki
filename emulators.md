@@ -31,7 +31,6 @@
 |pc engine|beetle pce fast|retroarch|
 |wswan/color|beetle cygne|retroarch|
 |------|--------|------|
-
 |scummvm|scummvm|?|
 |diablo|||
 |BOR|||
