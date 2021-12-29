@@ -1,8 +1,14 @@
+|system|emulator|source|
+|------|--------|------|
+|*saturn|yaba sanshiro 2|?|
+|*3ds|citra|github|
+|*n64|||
 |*arcade|final burn neo? mame? 2003?|retroarch|
 |*neogeo pocket/color|beetle neopop? race?|retroarch|
 |*dosbox|pure? svn? standalone?|?|
 |*quake|retroarch? standalone?|?|
 |*flashback|retroarch? standalone?|?|
+|*dreamcast|redream? flycast?|google play|
 |pokemon mini|pokemini|retroarch|
 |gameboy/color|gambatte|retroarch|
 |gb advance|mgba|retroarch|
@@ -15,15 +21,11 @@
 |32x|picodrive|retroarch|
 |pc engine|beetle pce fast|retroarch|
 |wswan/color|beetle cygne|retroarch|
-|*dreamcast|redream? flycast?|google play|
-|3ds|citra|github|
 |gamecube|dolphin mmjr2|setup wizard|
-|n64|||
 |nds|drastic|google play|
 |psx|duckstation|google play|
 |psp|ppsspp|google play|
 |ps2|aether|?|
-|saturn|yaba sanshiro 2|?|
 |scummvm|scummvm|?|
 |diablo|||
 |BOR|||
