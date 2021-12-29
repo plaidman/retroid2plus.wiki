@@ -1,0 +1,24 @@
+- drivers:
+    - video: vulkan
+    - menu: glui
+- input:
+    - aux sensor input: on
+    - haptic feedback: on
+    - hotkeys:
+        - hotkey enable: select
+        - fast forward: right stick right
+        - rewind: right stick left
+        - menu: start
+        - load state: L1
+        - save state: L2
+- latency:
+    - runahead: 1 frame
+- frame throttle
+    - rewind: 6 frames
+- user interface:
+    - advanced settings: on
+    - appearance:
+        - color: gruvbox dark
+- directory:
+    - bios
+    - file browser
