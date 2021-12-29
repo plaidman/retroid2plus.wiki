@@ -7,7 +7,7 @@
 |*quake|retroarch? standalone?|?|
 |*flashback|retroarch? standalone?|?|
 |*dreamcast|redream? flycast?|google play|
-
+|------|--------|------|
 |pokemon mini|pokemini|retroarch|
 |gameboy/color|gambatte|retroarch|
 |gb advance|mgba|retroarch|
@@ -17,21 +17,22 @@
 |snes|snes9x|retroarch|
 |n64|m64plus fz|google play|
 |gamecube|dolphin mmjr2|setup wizard|
-
+|------|--------|------|
 |gamegear|genesis plus gx|retroarch|
 |genesis|genesis plus gx|retroarch|
 |sega cd|genesis plus gx|retroarch|
 |32x|picodrive|retroarch|
 |saturn|yaba sanshiro 2|google play|
-
+|------|--------|------|
 |psx|duckstation|google play|
 |psp|ppsspp|google play|
 |ps2|aether|?|
-
+|------|--------|------|
 |pc engine|beetle pce fast|retroarch|
 |wswan/color|beetle cygne|retroarch|
-|scummvm|scummvm|?|
+|------|--------|------|
 
+|scummvm|scummvm|?|
 |diablo|||
 |BOR|||
 |xcom|||
