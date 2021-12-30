@@ -16,7 +16,7 @@
 |*sega cd|genesis plus gx|retroarch||
 |*32x|picodrive|retroarch||
 |saturn|yaba sanshiro 2|google play||
-|*dreamcast|flycast|[github](https://flyinghead.github.io/flycast-builds/)|rumble|
+|*dreamcast|flycast|[github](https://flyinghead.github.io/flycast-builds/) (dec 26th)|rumble|
 |------|--------|------|--------|
 |psx|duckstation|google play|rumble|
 |psp|ppsspp|google play||
