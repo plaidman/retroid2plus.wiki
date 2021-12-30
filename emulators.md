@@ -4,8 +4,7 @@
 |gameboy/color|gambatte|retroarch|rumble|
 |gameboy advance|mgba|retroarch|rumble/tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
-|*nds|drastic|google play|rumble/tilt?|
-|*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases) (dec 27th)|tilt?|
+|nds|drastic|google play|rumble/tilt|
 |nes|fceumm|retroarch||
 |snes|snes9x|retroarch||
 |n64|m64plus fz|google play|rumble|
