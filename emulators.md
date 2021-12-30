@@ -9,7 +9,7 @@
 |nes|fceumm|retroarch||
 |snes|snes9x|retroarch||
 |n64|m64plus fz|google play|rumble|
-|*gamecube|dolphin mmjr2|setup wizard|rumble?|
+|gamecube|dolphin mmjr2|setup wizard|rumble|
 |------|--------|------|--------|
 |gamegear|genesis plus gx|retroarch||
 |genesis|genesis plus gx|retroarch||
