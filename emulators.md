@@ -28,7 +28,6 @@
 |------|--------|------|--------|
 |scummvm|scummvm|google play||
 |flashback|reminiscence|retroarch||
-|openbor|openbor|[github](https://github.com/DCurrent/openbor/releases) (aug 21st, 2018)||
 |*dosbox|lr-pure? lr-svn? standalone?|?||
 |*quake|retroarch? standalone?|?||
 |*diablo||||
