@@ -1,42 +1,41 @@
 |system|emulator|source|
 |------|--------|------|
+|*pokemon mini|pokemini|retroarch|
+|*gameboy/color|gambatte|retroarch|
+|gameboy advance|mgba|retroarch|
+|*virtual boy|beetle vb|retroarch|
+|*nds|drastic|google play|
 |*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases) (dec 27th)|
-|*arcade|final burn neo? mame? 2003?|retroarch|
-|*neogeo pocket/color|beetle neopop? race?|retroarch|
-|*dosbox|pure? svn? standalone?|?|
-|*quake|retroarch? standalone?|?|
-|*flashback|reminiscence|retroarch|
-|*dreamcast|redream? flycast?|google play|
-|------|--------|------|
-|pokemon mini|pokemini|retroarch|
-|gameboy/color|gambatte|retroarch|
-|gb advance|mgba|retroarch|
-|virtual boy|beetle vb|retroarch|
-|nds|drastic|google play|
-|nes|fceumm|retroarch|
-|snes|snes9x|retroarch|
+|*nes|fceumm|retroarch|
+|*snes|snes9x|retroarch|
 |n64|m64plus fz|google play|
 |gamecube|dolphin mmjr2|setup wizard|
 |------|--------|------|
-|gamegear|genesis plus gx|retroarch|
-|genesis|genesis plus gx|retroarch|
-|sega cd|genesis plus gx|retroarch|
-|32x|picodrive|retroarch|
+|*gamegear|genesis plus gx|retroarch|
+|*genesis|genesis plus gx|retroarch|
+|*sega cd|genesis plus gx|retroarch|
+|*32x|picodrive|retroarch|
 |saturn|yaba sanshiro 2|google play|
+|*dreamcast|redream? flycast?|google play|
 |------|--------|------|
 |psx|duckstation|google play|
 |psp|ppsspp|google play|
-|ps2|aether|?|
+|*ps2|aether|?|
 |------|--------|------|
-|pc engine|beetle pce fast|retroarch|
-|wswan/color|beetle cygne|retroarch|
+|*arcade|final burn neo? mame? 2003?|retroarch|
+|*pc engine|beetle pce fast|retroarch|
+|*neogeo pocket/*color|beetle neopop? race?|retroarch|
+|*wswan/*color|beetle cygne|retroarch|
 |------|--------|------|
-|scummvm|scummvm|?|
-|diablo|||
-|BOR|||
-|xcom|||
-|doom|||
-|exagear|||
-|morrowind|||
-|pico 8|||
-|rpg maker|||
+|*scummvm|scummvm|?|
+|*dosbox|pure? svn? standalone?|?|
+|*quake|retroarch? standalone?|?|
+|*flashback|reminiscence|retroarch|
+|*diablo|||
+|*morrowind|||
+|*BOR|||
+|*xcom|||
+|*doom|||
+|*exagear|||
+|*pico 8|||
+|*rpg maker|||
