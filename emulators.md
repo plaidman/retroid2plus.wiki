@@ -21,7 +21,7 @@
 |psp|ppsspp|google play||
 |*ps2|aether|?|rumble?|
 |------|--------|------|--------|
-|*arcade|final burn neo? mame? 2003?|retroarch||
+|arcade|final burn neo|retroarch||
 |pc engine|beetle pce fast|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
