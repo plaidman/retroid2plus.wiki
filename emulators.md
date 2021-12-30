@@ -1,13 +1,13 @@
 |system|emulator|source|
 |------|--------|------|
-|*pokemon mini|pokemini|retroarch|
-|*gameboy/color|gambatte|retroarch|
+|pokemon mini|pokemini|retroarch|
+|gameboy/color|gambatte|retroarch|
 |gameboy advance|mgba|retroarch|
-|*virtual boy|beetle vb|retroarch|
+|virtual boy|beetle vb|retroarch|
 |*nds|drastic|google play|
 |*3ds|citra|[github](https://github.com/Gamer64ytb/Citra-Enhanced/releases) (dec 27th)|
-|*nes|fceumm|retroarch|
-|*snes|snes9x|retroarch|
+|nes|fceumm|retroarch|
+|snes|snes9x|retroarch|
 |n64|m64plus fz|google play|
 |gamecube|dolphin mmjr2|setup wizard|
 |------|--------|------|
