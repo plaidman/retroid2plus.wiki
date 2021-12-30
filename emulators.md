@@ -16,7 +16,7 @@
 |*sega cd|genesis plus gx|retroarch|
 |*32x|picodrive|retroarch|
 |saturn|yaba sanshiro 2|google play|
-|dreamcast|redream|google play|
+|*dreamcast|redream|google play|
 |------|--------|------|
 |psx|duckstation|google play|
 |psp|ppsspp|google play|
