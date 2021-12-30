@@ -26,10 +26,10 @@
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
 |------|--------|------|--------|
-|*scummvm|scummvm|?||
+|scummvm|scummvm|google play||
+|flashback|reminiscence|retroarch||
 |*dosbox|lr-pure? lr-svn? standalone?|?||
 |*quake|retroarch? standalone?|?||
-|flashback|reminiscence|retroarch||
 |*diablo||||
 |*morrowind||||
 |*BOR||||
