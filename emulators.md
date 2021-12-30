@@ -1,6 +1,6 @@
 |system|emulator|source|features|
 |------|--------|------|--------|
-|*pokemon mini|pokemini|retroarch|rumble|
+|pokemon mini|pokemini|retroarch|rumble|
 |*gameboy/color|gambatte|retroarch|rumble/tilt?|
 |*gameboy advance|mgba|retroarch|rumble?/tilt?|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
