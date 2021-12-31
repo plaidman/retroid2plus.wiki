@@ -18,7 +18,7 @@
 |*dreamcast|flycast|[github](https://flyinghead.github.io/flycast-builds/) (dec 26th)/retroarch|rumble|
 |------|--------|------|--------|
 |*psx|duckstation|google play/retroarch?|rumble|
-|*psp|ppsspp|google play/retroarch?||
+|*psp|ppsspp|google play/retroarch?|tilt (maps to buttons)|
 |*ps2|aether|?|rumble?|
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
