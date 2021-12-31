@@ -15,6 +15,11 @@
     - runahead: 1 frame
 - frame throttle
     - rewind: 6 frames
+- on-screen display:
+    - [install these files somewhere](https://github.com/plaidman/retroid2plus/tree/main/retroarch/overlays)
+    - on-screen overlay:
+        - overlay preset: navigate to one of those .cfg files
+        - opacity: 0.33
 - user interface:
     - advanced settings: on
     - appearance:
