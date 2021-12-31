@@ -1,5 +1,5 @@
 - drivers:
-    - video: vulkan
+    - video: gl
     - menu: glui
 - input:
     - aux sensor input: on
