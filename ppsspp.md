@@ -1,0 +1,9 @@
+- backend: opengl (better performance than vulkan)
+- mode: buffered rendering
+- simulate block transfer:
+    - on for accurate graphics
+    - off for speed
+- frame skipping: 1
+- frame skipping type: percent
+- auto frameskip: on
+- system: confirmation button: circle
