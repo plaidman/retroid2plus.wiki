@@ -1,2 +1,2 @@
 - https://mupen64plus.org/wiki/index.php?title=GameCompatibility
-- yoshi's story needs a special config
+- some games require tinkering with the emulator
