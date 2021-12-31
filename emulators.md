@@ -7,7 +7,7 @@
 |nds|drastic|google play|rumble/tilt|
 |nes|fceumm|retroarch||
 |snes|snes9x|retroarch||
-|n64|m64plus fz|google play|rumble|
+|*n64|m64plus fz|google play/retroarch?|rumble|
 |gamecube|dolphin mmjr2|setup wizard|rumble|
 |------|--------|------|--------|
 |gamegear|genesis plus gx|retroarch||
@@ -15,10 +15,10 @@
 |sega cd|genesis plus gx|retroarch||
 |32x|picodrive|retroarch||
 |saturn|yaba sanshiro 2|google play||
-|dreamcast|flycast|[github](https://flyinghead.github.io/flycast-builds/) (dec 26th)|rumble|
+|*dreamcast|flycast|[github](https://flyinghead.github.io/flycast-builds/) (dec 26th)/retroarch|rumble|
 |------|--------|------|--------|
-|psx|duckstation|google play|rumble|
-|psp|ppsspp|google play||
+|*psx|duckstation|google play/retroarch?|rumble|
+|*psp|ppsspp|google play/retroarch?||
 |*ps2|aether|?|rumble?|
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
