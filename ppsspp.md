@@ -1,5 +1,7 @@
 - backend: opengl (better performance than vulkan)
-- mode: buffered rendering
+- mode:
+    - buffered rendering for accurate graphics
+    - non-buffered for speed
 - simulate block transfer:
     - on for accurate graphics
     - off for speed
