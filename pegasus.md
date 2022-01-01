@@ -11,6 +11,7 @@ todo
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
     - https://github.com/PlayingKarrde/switchOS
+        - https://github.com/valsou/switchOS (maybe adds favorites or some such)
     - https://github.com/dragoonDorise/RP-Switch
     - https://github.com/djfumberger/retromega
     - https://github.com/dragoonDorise/RP-RG351
