@@ -1,6 +1,5 @@
-https://www.youtube.com/watch?v=fGWve7YYwGQ&t=0s
-
-todo
+- https://www.youtube.com/watch?v=fGWve7YYwGQ
+- https://basvroegop.nl/pegasus
 - transfer and rescrape for gamecube
 - rescrape for systems with 100+ games
 - check out games that were not scanned properly
