@@ -1,24 +1,25 @@
 - https://www.youtube.com/watch?v=fGWve7YYwGQ
 - https://basvroegop.nl/pegasus
 - transfer and rescrape for systems that I missed the first time around
+    - ngp
     - gamecube
     - gba
     - gbc
     - genesis
     - nes
-    - ngp
     - snes
-- check out 21 games that were not scanned properly
-    - dosbox (1)
-    - gameboy ()
-    - n64 ()
-    - nds ()
-    - ngpc ()
-    - pcengine ()
-    - pokemini ()
-    - sega cd ()
-    - wswan ()
-    - wswanc ()
+    - dosbox
+    - scummvm
+- check out 20 unrecognized games
+    - gameboy (2)
+    - n64 (1)
+    - nds (1)
+    - ngpc (1)
+    - pcengine (1)
+    - pokemini (4)
+    - sega cd (1)
+    - wswan (4)
+    - wswanc (5)
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
@@ -29,6 +30,7 @@
     - https://github.com/dragoonDorise/RP-RG351
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
+- combine multifile games
 - fix emulators that don't work
     - dreamcast maybe use retroarch?
 - figure out how to list android games in their own category
