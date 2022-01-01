@@ -22,3 +22,4 @@ todo
     - ppsspp works (broken metadata mentioned in video)
     - neo geo pocket/color (forgot to include it)
 - check how to use multiple emulators in a single system
+- make sure scummvm is in the android section and remove metadata (no direct launcher)
