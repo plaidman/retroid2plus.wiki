@@ -20,3 +20,4 @@ todo
     - yabasanshiro 2 (not pro) works
     - m64plus fz works (not mupen)
     - ppsspp works (broken metadata mentioned in video)
+- check how to use multiple emulators in a single system
