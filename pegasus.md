@@ -8,7 +8,6 @@
     - nes
     - ngp
     - snes
-- rescrape for videos?
 - check out 21 games that were not scanned properly
     - dosbox (1)
     - gameboy ()
@@ -38,3 +37,4 @@
     - snes vs bsnes
     - gambatte, sameboy, mgba
 - figure out how to list scummvm games
+- rescrape for videos?
