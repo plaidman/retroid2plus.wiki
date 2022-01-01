@@ -1,6 +1,7 @@
 - https://www.youtube.com/watch?v=fGWve7YYwGQ
 - https://basvroegop.nl/pegasus
-- transfer and rescrape for gamecube
+- transfer and rescrape for systems that I missed the first time around
+    - gamecube
 - rescrape for systems with 100+ games
 - check out games that were not scanned properly
     - bonk's revenge (USA) (pce) was unable to unzip
