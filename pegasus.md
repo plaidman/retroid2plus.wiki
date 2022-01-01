@@ -6,7 +6,6 @@ todo
 - check out games that were not scanned properly
     - bonk's revenge (USA) (pce) was unable to unzip
     - games not found
-- make sure ppsspp metadata has been fixed
 - rescrape for videos
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
@@ -17,5 +16,7 @@ todo
     - https://github.com/dragoonDorise/RP-RG351
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
-- verify yabasanshiro 2 (not pro) works
-- verify m64plus fz works (not mupen)
+- verify emulators work
+    - yabasanshiro 2 (not pro) works
+    - m64plus fz works (not mupen)
+    - ppsspp works (broken metadata mentioned in video)
