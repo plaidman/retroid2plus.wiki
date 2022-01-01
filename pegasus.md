@@ -31,6 +31,8 @@
     - https://github.com/basvroegop/RetroidFlix
 - fix emulators that don't work
     - dreamcast maybe use retroarch?
+- figure out how to list android games in their own category
+    - hide android category if we can exit to AOSP launcher
 - fix short names so themes work
 - hide android apps that shouldn't appear
 - check how to use multiple emulators in a single system
