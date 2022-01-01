@@ -1,1 +1,20 @@
+https://www.youtube.com/watch?v=fGWve7YYwGQ&t=0s
+
 todo
+- transfer and rescrape for gamecube
+- rescrape for systems with 100+ games
+- check out games that were not scanned properly
+    - bonk's revenge (USA) (pce) was unable to unzip
+    - games not found
+- make sure ppsspp metadata has been fixed
+- rescrape for videos
+- themes
+    - https://github.com/mmatyas/pegasus-theme-grid-micro
+    - https://github.com/DFOXpro/rp2-pegasus-theme-grid
+    - https://github.com/PlayingKarrde/switchOS
+    - https://github.com/dragoonDorise/RP-Switch
+    - https://github.com/djfumberger/retromega
+    - https://github.com/dragoonDorise/RP-RG351
+    - https://github.com/basvroegop/RetroidStation
+    - https://github.com/basvroegop/RetroidFlix
+- verify yabasanshiro 2 (not pro) works
