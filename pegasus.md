@@ -30,6 +30,7 @@
     - https://github.com/dragoonDorise/RP-RG351
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
+- remote day and month from release date
 - combine multifile games
 - fix emulators that don't work
     - dreamcast maybe use retroarch?
