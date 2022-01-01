@@ -9,9 +9,17 @@
     - ngp
     - snes
 - rescrape for videos?
-- check out games that were not scanned properly
-    - bonk's revenge (USA) (pce) was unable to unzip
-    - 21 games not found
+- check out 21 games that were not scanned properly
+    - dosbox (1)
+    - gameboy ()
+    - n64 ()
+    - nds ()
+    - ngpc ()
+    - pcengine ()
+    - pokemini ()
+    - sega cd ()
+    - wswan ()
+    - wswanc ()
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
