@@ -18,3 +18,4 @@ todo
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
 - verify yabasanshiro 2 (not pro) works
+- verify m64plus fz works (not mupen)
