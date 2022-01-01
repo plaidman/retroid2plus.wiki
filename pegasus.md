@@ -31,7 +31,7 @@
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
 - fix emulators that don't work
-    - dreamcast
+    - dreamcast maybe use retroarch?
 - fix short names so themes work
 - hide android apps that shouldn't appear
 - check how to use multiple emulators in a single system
