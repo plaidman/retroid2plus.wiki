@@ -2,11 +2,16 @@
 - https://basvroegop.nl/pegasus
 - transfer and rescrape for systems that I missed the first time around
     - gamecube
-- rescrape for systems with 100+ games
+    - gba
+    - gbc
+    - genesis
+    - nes
+    - ngp
+    - snes
+- rescrape for videos?
 - check out games that were not scanned properly
     - bonk's revenge (USA) (pce) was unable to unzip
-    - games not found
-- rescrape for videos
+    - 21 games not found
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
@@ -17,12 +22,11 @@
     - https://github.com/dragoonDorise/RP-RG351
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
-- verify emulators work
-    - yabasanshiro 2 (not pro) works
-    - m64plus fz works (not mupen)
-    - ppsspp works (broken metadata mentioned in video)
-    - neo geo pocket/color (forgot to include it)
+- fix emulators that don't work
+    - dreamcast
+- fix short names so themes work
+- hide android apps that shouldn't appear
 - check how to use multiple emulators in a single system
     - snes vs bsnes
     - gambatte, sameboy, mgba
-- make sure scummvm is in the android section and remove metadata (no direct launcher)
+- figure out how to list scummvm games
