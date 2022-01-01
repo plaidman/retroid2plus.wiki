@@ -10,7 +10,7 @@
     - snes
     - dosbox
     - scummvm
-- check out 20 unrecognized games
+- manually set up unrecognized games
     - gameboy (2)
     - n64 (1)
     - nds (1)
