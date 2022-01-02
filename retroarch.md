@@ -7,16 +7,17 @@
     - menu controls:
         - swap OK and cancel: off
     - hotkeys:
+        - confirm quit: on
         - hotkey enable: select
         - fast forward: right stick right
         - rewind: right stick left
-        - menu: start
+        - quit: R1
         - load state: L1
         - save state: L2
 - latency:
     - runahead: 1 frame
 - frame throttle
-    - rewind: 6 frames
+    - rewind: 12 frames
 - on-screen display:
     - [install these files somewhere](https://github.com/plaidman/retroid2plus/tree/main/retroarch/overlays)
     - on-screen overlay:
@@ -29,3 +30,5 @@
 - directory:
     - bios
     - file browser
+    - save files
+    - save states
