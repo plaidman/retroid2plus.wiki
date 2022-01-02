@@ -12,6 +12,8 @@
     - scummvm
 - manually set up unrecognized games
     - gameboy (2)
+        - pokemon green version
+        - saga 3 (delete rom, duplicate)
     - n64 (1)
     - nds (1)
     - ngpc (1)
