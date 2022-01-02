@@ -1,27 +1,57 @@
 - https://www.youtube.com/watch?v=fGWve7YYwGQ
 - https://basvroegop.nl/pegasus
-- transfer and rescrape for systems that I missed the first time around
-    - ngp
-    - gamecube
-    - gba
-    - gbc
-    - genesis
-    - nes
-    - snes
-    - dosbox
-    - scummvm
 - manually set up unrecognized games
-    - gameboy (2)
-        - pokemon green version
-        - saga 3 (delete rom, duplicate)
-    - n64 (1)
-    - nds (1)
-    - ngpc (1)
-    - pcengine (1)
-    - pokemini (4)
-    - sega cd (1)
-    - wswan (4)
-    - wswanc (5)
+    - gameboy
+        - https://screenscraper.fr/gameinfos.php?plateforme=9&gameid=69850
+    - gba
+        - https://screenscraper.fr/gameinfos.php?plateforme=12&gameid=3983
+    - gbc
+        - https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Picross_(Game_Boy_Color) (unreleased)
+        - https://screenscraper.fr/gameinfos.php?plateforme=10&gameid=82537
+        - https://screenscraper.fr/gameinfos.php?plateforme=10&gameid=82594
+    - n64
+        - https://screenscraper.fr/gameinfos.php?plateforme=14&gameid=59770
+    - nds
+        - https://screenscraper.fr/gameinfos.php?plateforme=15&gameid=5760
+    - nes
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=1257
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=18720
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=71405
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=1278
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=18684
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=1489
+        - https://screenscraper.fr/gameinfos.php?plateforme=3&gameid=18727
+    - ngpc
+        - https://screenscraper.fr/gameinfos.php?plateforme=82&gameid=87565
+    - pcengine
+        - https://en.wikipedia.org/wiki/Final_Match_Tennis (unreleased)
+        - https://www.mobygames.com/game/human-sports-festival
+    - pokemini
+        - flappy bird
+        - lights out
+        - https://screenscraper.fr/gameinfos.php?plateforme=211&gameid=189016
+    - segacd
+        - attach to cd 2
+    - snes
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=19013
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=19028
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=2550
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=38993
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=19061
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=2734
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=2172
+        - https://screenscraper.fr/gameinfos.php?plateforme=4&gameid=2630
+    - wswan
+        - https://screenscraper.fr/gameinfos.php?plateforme=45&gameid=99357
+        - https://screenscraper.fr/gameinfos.php?plateforme=45&gameid=65794
+        - https://screenscraper.fr/gameinfos.php?plateforme=45&gameid=38484
+    - wswanc
+        - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=38537
+        - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=87643
+        - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=87673
+        - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=87636
+        - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=38536
+
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
@@ -32,14 +62,12 @@
     - https://github.com/dragoonDorise/RP-RG351
     - https://github.com/basvroegop/RetroidStation
     - https://github.com/basvroegop/RetroidFlix
-- remote day and month from release date
 - combine multifile games
 - fix emulators that don't work
-    - dreamcast maybe use retroarch?
+    - dreamcast: redream or retroarch?
 - figure out how to list android games in their own category
     - hide android category if we can exit to AOSP launcher
 - fix short names so themes work
-- hide android apps that shouldn't appear
 - check how to use multiple emulators in a single system
     - snes vs bsnes
     - gambatte, sameboy, mgba
