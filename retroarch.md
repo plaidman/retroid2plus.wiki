@@ -4,6 +4,8 @@
 - input:
     - aux sensor input: on
     - haptic feedback: on
+    - menu controls:
+        - swap OK and cancel: off
     - hotkeys:
         - hotkey enable: select
         - fast forward: right stick right
