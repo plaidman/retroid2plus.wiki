@@ -51,7 +51,6 @@
         - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=87673
         - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=87636
         - https://screenscraper.fr/gameinfos.php?plateforme=46&gameid=38536
-
 - themes
     - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
