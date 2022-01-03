@@ -17,8 +17,8 @@
 |saturn|yaba sanshiro 2|google play||
 |dreamcast|redream|google play||
 |------|--------|------|--------|
-|psx|duckstation|google play/retroarch?|rumble|
-|psp|ppsspp|google play/retroarch?||
+|psx|duckstation|google play|rumble|
+|psp|ppsspp|google play||
 |*ps2|aether|?|rumble?|
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
@@ -29,8 +29,8 @@
 |dosbox|dosbox-pure|retroarch||
 |------|--------|------|--------|
 |flashback|reminiscence|retroarch||
-|*metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
-|*morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Nov 22nd)||
+|metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
+|morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Nov 22nd)||
 |*quake|retroarch? standalone?|?||
 |*diablo||||
 |*xcom||||
