@@ -25,12 +25,12 @@
 |pc engine|beetle pce fast|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
-|------|--------|------|--------|
 |scummvm|scummvm|google play||
-|flashback|reminiscence|retroarch||
-|*metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download)
-|*morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases)||
 |*dosbox|lr-pure? lr-svn? standalone?|?||
+|------|--------|------|--------|
+|flashback|reminiscence|retroarch||
+|*metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
+|*morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Nov 22nd)||
 |*quake|retroarch? standalone?|?||
 |*diablo||||
 |*xcom||||
@@ -40,3 +40,5 @@
 |*rpg maker||||
 |------|--------|------|--------|
 |file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Dec 10th)||
+|retroarch||[website](https://www.retroarch.com/?page=platforms) (1.9.14)||
+|pegasus||[website](https://pegasus-frontend.org/#downloads) (Dec 13th)||
