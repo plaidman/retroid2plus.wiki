@@ -25,7 +25,7 @@
 |pc engine|beetle pce fast|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
-|scummvm|scummvm|google play||
+|scummvm|standalone|google play||
 |*dosbox|lr-pure? lr-svn? standalone?|?||
 |------|--------|------|--------|
 |flashback|reminiscence|retroarch||
