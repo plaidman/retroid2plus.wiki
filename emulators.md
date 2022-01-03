@@ -19,7 +19,6 @@
 |------|--------|------|--------|
 |psx|duckstation|google play|rumble|
 |psp|ppsspp|google play||
-|*ps2|aether|?|rumble?|
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
 |pc engine|beetle pce fast|retroarch||
