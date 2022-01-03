@@ -26,7 +26,7 @@
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
 |scummvm|standalone|google play||
-|*dosbox|lr-pure? lr-svn? standalone?|?||
+|dosbox|dosbox-pure|retroarch||
 |------|--------|------|--------|
 |flashback|reminiscence|retroarch||
 |*metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
