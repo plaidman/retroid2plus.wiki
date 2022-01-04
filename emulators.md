@@ -33,10 +33,8 @@
 |*diablo|devilution|google play||
 |*windows|exagear|3.0.2||
 |*xcom|open xcom ce|[website](https://openxcom.org/forum/index.php/topic,5258.0.html)||
-|*quake|retroarch? quad touch?|?||
+|*quake|retroarch? quad touch?|||
 |*doom|retroarch? delta touch?|||
-|*pico 8||||
-|*rpg maker||||
 |------|--------|------|--------|
 |file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Dec 10th)||
 |retroarch||[website](https://www.retroarch.com/?page=platforms) (1.9.14)||
