@@ -36,4 +36,4 @@
 |------|--------|------|--------|
 |file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Dec 10th)||
 |retroarch||[website](https://www.retroarch.com/?page=platforms) (1.9.14)||
-|pegasus||[website](https://pegasus-frontend.org/#downloads) (Dec 13th)||
+|frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (Dec 13th)||
