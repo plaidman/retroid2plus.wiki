@@ -1,2 +1,0 @@
-- https://mupen64plus.org/wiki/index.php?title=GameCompatibility
-- some games require tinkering with the renderer settings
