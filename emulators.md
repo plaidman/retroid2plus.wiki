@@ -32,7 +32,7 @@
 |morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Nov 22nd)||
 |*diablo|devilution|google play||
 |*windows|exagear|3.0.2||
-|*xcom|open xcom ce|[website](https://openxcom.org/forum/index.php/topic,5258.0.html)||
+|*xcom|open xcom ex|[website](https://openxcom.org/forum/index.php/topic,5258.0.html)||
 |*quake|retroarch? quad touch?|||
 |*doom|retroarch? delta touch?|||
 |------|--------|------|--------|
