@@ -24,17 +24,17 @@
 |pc engine|beetle pce fast|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
-|scummvm|standalone|google play||
-|dosbox|dosbox-pure|retroarch||
+|scumm|standalone|google play||
+|dos|dosbox-pure|retroarch||
 |------|--------|------|--------|
 |flashback|reminiscence|retroarch||
 |metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
 |morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Nov 22nd)||
-|*quake|retroarch? standalone?|?||
-|*diablo||||
-|*xcom||||
-|*doom||||
-|*exagear||||
+|*diablo|devilution|google play||
+|*windows|exagear|3.0.2||
+|*xcom|open xcom ce|[website](https://openxcom.org/forum/index.php/topic,5258.0.html)||
+|*quake|retroarch? quad touch?|?||
+|*doom|retroarch? delta touch?|||
 |*pico 8||||
 |*rpg maker||||
 |------|--------|------|--------|
