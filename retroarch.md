@@ -32,3 +32,12 @@
     - file browser
     - save files
     - save states
+- shaders
+    - crt geom
+    - crt hylian
+    - crt lottes/multipass/fast
+    - crt pi
+    - crt royale/others
+    - crt sim
+    - fakelottes
+    - gritsscanlines
