@@ -1,6 +1,9 @@
-|system|emulator|source|features|
+|system|software|source|features|
 |------|--------|------|--------|
-|pokemon mini|pokemini|retroarch|rumble|
+|frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (Dec 13th)|||pokemon mini|pokemini|retroarch|rumble|
+|file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Dec 10th)||
+|retroarch||[website](https://www.retroarch.com/?page=platforms) (1.9.14)||
+|------|--------|------|--------|
 |gameboy/color|gambatte|retroarch|rumble|
 |gameboy advance|mgba|retroarch|rumble/tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
@@ -33,7 +36,3 @@
 |*windows|exagear|3.0.2||
 |*quake|retroarch? quad touch?|||
 |*doom|retroarch? delta touch?|||
-|------|--------|------|--------|
-|file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Dec 10th)||
-|retroarch||[website](https://www.retroarch.com/?page=platforms) (1.9.14)||
-|frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (Dec 13th)||
