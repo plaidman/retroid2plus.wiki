@@ -39,5 +39,5 @@
     - crt pi
     - crt royale/others
     - crt sim
-    - fakelottes
+    - fakelottes https://github.com/plaidman/rgb10max/wiki/shaders
     - gritsscanlines
