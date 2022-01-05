@@ -28,7 +28,7 @@
     - file browser
     - save files
     - save states
-- 16 bit and lower systems:
+- core specific options:
     - latency:
         - runahead: 1 frame
     - frame throttle
