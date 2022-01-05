@@ -14,10 +14,6 @@
         - quit: R1
         - load state: L1
         - save state: L2
-- latency:
-    - runahead: 1 frame
-- frame throttle
-    - rewind: 12 frames
 - on-screen display:
     - [install these files somewhere](https://github.com/plaidman/retroid2plus/tree/main/retroarch/overlays)
     - on-screen overlay:
@@ -32,3 +28,8 @@
     - file browser
     - save files
     - save states
+- 16 bit and lower systems:
+    - latency:
+        - runahead: 1 frame
+    - frame throttle
+        - rewind: 12 frames
