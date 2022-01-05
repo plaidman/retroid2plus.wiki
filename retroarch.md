@@ -32,4 +32,4 @@
     - latency:
         - runahead: 1 frame
     - frame throttle
-        - rewind: 12 frames
+        - rewind: 20 frames
