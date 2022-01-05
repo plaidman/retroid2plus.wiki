@@ -1,6 +1,9 @@
 - drivers:
     - video: gl
     - menu: glui
+- video:
+    - integer scaling: off
+    - bilinear filter: off
 - input:
     - aux sensor input: on
     - haptic feedback: on
@@ -33,3 +36,8 @@
         - runahead: 1 frame
     - frame throttle
         - rewind: 20 frames
+- shaders:
+    - https://docs.google.com/document/d/12DmacLCtLKdMoQyNDwBm0tOSOb5-vey6BWHL-oG8DrI/edit
+    - shader: interpolation > bandlimit-pixel
+    - params: smoothness: tweak per system
+    - video filter: grid 2x or 3x for handhelds only
