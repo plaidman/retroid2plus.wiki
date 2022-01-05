@@ -8,7 +8,7 @@
 |gameboy advance|mgba|retroarch|rumble/tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
 |nds|drastic|google play|rumble/tilt|
-|nes|fceumm|retroarch||
+|nes|mesen|retroarch||
 |snes|snes9x|retroarch||
 |n64|m64plus fz|google play|rumble|
 |gamecube|dolphin mmjr2|setup wizard|rumble|
