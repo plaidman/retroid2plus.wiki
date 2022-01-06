@@ -5,8 +5,6 @@
     - https://github.com/dragoonDorise/RP-Switch
     - https://github.com/djfumberger/retromega
     - https://github.com/dragoonDorise/RP-RG351
-    - https://github.com/basvroegop/RetroidStation
-    - https://github.com/basvroegop/RetroidFlix
 - combine multifile games
 - figure out how to list android games in their own category
     - hide android category if we can exit to AOSP launcher
