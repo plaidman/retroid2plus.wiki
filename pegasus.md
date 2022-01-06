@@ -1,7 +1,6 @@
 - https://www.youtube.com/watch?v=fGWve7YYwGQ
 - https://basvroegop.nl/pegasus
 - themes
-    - https://github.com/mmatyas/pegasus-theme-grid-micro
     - https://github.com/DFOXpro/rp2-pegasus-theme-grid
     - https://github.com/PlayingKarrde/switchOS
         - https://github.com/valsou/switchOS (maybe adds favorites or some such)
