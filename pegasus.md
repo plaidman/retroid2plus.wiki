@@ -1,13 +1,1 @@
-- https://www.youtube.com/watch?v=fGWve7YYwGQ
-- https://basvroegop.nl/pegasus
-- themes
-    - https://github.com/DFOXpro/rp2-pegasus-theme-grid
-    - https://github.com/dragoonDorise/RP-Switch
-    - https://github.com/djfumberger/retromega
-    - https://github.com/dragoonDorise/RP-RG351
-- combine multifile games
-- figure out how to list android games in their own category
-    - hide android category if we can exit to AOSP launcher
-- fix short names so themes work
-- figure out how to list scummvm games
-- rescrape for videos?
+notes about scummvm and standalone android games
