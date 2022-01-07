@@ -1,1 +1,1 @@
-notes about scummvm and standalone android games
+soonish: notes about scummvm and standalone android games
