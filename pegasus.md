@@ -1,7 +1,8 @@
-- scraping:
-    - you may be able to scrape on your RP2+ with this
-    - https://github.com/SoumyBhow/Skyscraper-Android-Installer-Script
+- [skyscraper for android](https://github.com/SoumyBhow/Skyscraper-Android-Installer-Script)
+- [ES theme converter](https://retropie.org.uk/forum/topic/24610/es-to-pegasus-theme-converter/2)
 - scummvm
     - starting the application, options are hard-coded. will need modification to specify a game id
 - android
-soonish: notes about scummvm and standalone android games
+    - empty xyz.android file in the folder
+    - xyz.png files for media
+    - each game will have a custom launch entry in metadata to point to the game
