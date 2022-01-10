@@ -15,9 +15,6 @@ am start
   -e APK /data/app/com.retroarch.aarch64-1/base.apk
   -e SDCARD /storage/emulated/0
   -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
-  --activity-clear-task
-  --activity-clear-top
-  --activity-no-history
 ```
 - utilities:
     - [skyscraper for android](https://github.com/SoumyBhow/Skyscraper-Android-Installer-Script)
