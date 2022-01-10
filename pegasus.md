@@ -8,7 +8,7 @@
 am start
   -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
   -e ROM {file.path}
-  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/snes9x_libretro_android.so
+  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/<CORENAME>_libretro_android.so
   -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
   -e IME com.android.inputmethod.latin/.LatinIME
   -e DATADIR /data/data/com.retroarch.aarch64
