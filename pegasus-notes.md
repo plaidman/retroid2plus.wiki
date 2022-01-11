@@ -4,6 +4,6 @@
 - scummvm:
     - starting the application, options are hard-coded. will need modification to specify a game id
 - android:
-    - empty xyz.android file in the folder
+    - empty xyz.and file in the folder
     - xyz.png files for media
     - each game will have a custom launch entry in metadata to point to the game
