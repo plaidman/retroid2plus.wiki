@@ -4,6 +4,9 @@
 - scummvm:
     - starting the application, options are hard-coded. will need modification to specify a game id
 - android:
-    - empty xyz.and file in the folder
-    - xyz.png files for media
-    - each game will have a custom launch entry in metadata to point to the game
+    - settings -> sources -> android apps will create a new collection `Android`
+    - if you turn this source off, but create your own collection `Android`, it will replace the standard android list in themes
+        - you can also create an android collection with a different title and it will show in the regular collections
+    - [android metadata](https://github.com/plaidman/retroid2plus/blob/main/pegasus/android/metadata.pegasus.txt)
+    - in this example, each game will have a corresponding `.and` file in the android folder
+    - each game will also have a custom `launch` command to target the game's main activity
