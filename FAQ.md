@@ -1,6 +1,8 @@
 ## Q: Pros and cons of each type of frontend:
-### A: 
-
+<details>
+<summary><b><u>
+  A: stock, dig, reset collection, pegasus
+</u></b></summary>
 
 stock: (when first starting, learning how the emulators work)
 - \+ literally no setup, totally free
@@ -31,4 +33,6 @@ pegasus: (good for a tinkerer)
 - \- most complicated out of the four to set up
 - \- scraping images and metadata requires some extra steps (about as hard as emulationstation)
     - (this can be done on system with a separate app, or on a PC)
-- \- fewer themes available than Dig (though they are subjectively better) 
+- \- fewer themes available than Dig (though they are subjectively better)
+---
+</details>
