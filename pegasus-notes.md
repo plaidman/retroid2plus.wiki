@@ -1,6 +1,4 @@
-- utilities:
-    - [skyscraper for android](https://github.com/SoumyBhow/Skyscraper-Android-Installer-Script)
-    - [ES theme converter](https://retropie.org.uk/forum/topic/24610/es-to-pegasus-theme-converter/2)
+- [pegasus installer](https://www.pegasus-installer.com/)
 - scummvm:
     - starting the application, options are hard-coded. will need modification to specify a game id
 - custom android collection:
