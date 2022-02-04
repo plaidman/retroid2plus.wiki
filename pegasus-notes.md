@@ -3,14 +3,15 @@
     - [ES theme converter](https://retropie.org.uk/forum/topic/24610/es-to-pegasus-theme-converter/2)
 - scummvm:
     - starting the application, options are hard-coded. will need modification to specify a game id
-- android:
+- custom android collection:
     - settings -> sources -> android apps will create a new collection `Android`
     - if you turn this source off, but create your own collection `Android`, it will replace the standard android list in themes
         - you can also create an android collection with a different title and it will show in the regular collections
     - [android metadata](https://github.com/plaidman/retroid2plus/blob/main/pegasus/android/metadata.pegasus.txt)
     - in this example, each game will have a corresponding `.and` file in the android folder
     - each game will also have a custom `launch` command to target the game's main activity
-- pico8:
+    - with this setup, each .and game will act like a rom file, it can have metadata, boxart, and everything
+- pico8 collection:
     - each game will need its own launch command to open a browser directly into the lexaloffle site
     - `am start -a android.intent.action.VIEW -d https://www.lexaloffle.com/bbs/?pid=59253#p`
     - still need a game file and a copy of the game file in metadata for screenshots
