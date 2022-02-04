@@ -5,7 +5,7 @@
     - settings -> sources -> android apps will create a new collection named `Android`, shortname `android`
         - you can turn this source off, and replace with your own collection, and themes will pick it up like normal.
         - if you create this custom collection, but leave the android source on, it will overwrite the custom collection.
-    - [android metadata](https://github.com/plaidman/retroid2plus/blob/main/pegasus/android/metadata.pegasus.txt)
+    - [metadata file for custom android collection](https://github.com/plaidman/retroid2plus/blob/main/pegasus/android/metadata.pegasus.txt)
     - in this example, each game will have a corresponding `.and` file in the android folder
     - each game will also have a custom `launch` command to target the game's main activity
     - with this setup, each .and game will act like a rom file, it can have metadata, boxart, and everything
