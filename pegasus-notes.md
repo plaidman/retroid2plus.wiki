@@ -10,3 +10,7 @@
     - [android metadata](https://github.com/plaidman/retroid2plus/blob/main/pegasus/android/metadata.pegasus.txt)
     - in this example, each game will have a corresponding `.and` file in the android folder
     - each game will also have a custom `launch` command to target the game's main activity
+- pico8:
+    - launch command can be used to open a browser directly into the lexaloffle site
+    - `am start -a android.intent.action.VIEW -d https://www.lexaloffle.com/bbs/?pid=59253#p`
+    - still need a game file and a copy of the game file in metadata for screenshots
