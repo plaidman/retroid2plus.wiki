@@ -5,7 +5,7 @@ click each heading to expand
   pegasus
 </u></b></summary>
 
-[pegasus notes wiki page]()
+[pegasus notes wiki page](https://github.com/plaidman/retroid2plus/wiki/2.1)-pegasus-notes)
 ---
 </details>
 
