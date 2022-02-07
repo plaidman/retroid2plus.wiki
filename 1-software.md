@@ -41,4 +41,4 @@
 
 \* `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+. `fceumm` is full speed on all games, even with overclocking, sprite limit removal, etc - but it doesn't have perfect accuracy. It's probably rare that you'll run into a game with problems but they do exist.
 
-\** `flycast` has higher accuracy and support for rumble, microphone (e.g. Seaman). Unfortunately I haven't found a good config to make it run games directly with Pegasus. `redream` plays games fine for the most part, and works directly loading games with pegasus, but it's missing features.
+\** `flycast` has higher accuracy and support for rumble, microphone (for Seaman). Unfortunately I haven't found a good config to make it run games directly with Pegasus. `redream` plays games fine for the most part, and works directly loading games with pegasus, but it's missing features.
