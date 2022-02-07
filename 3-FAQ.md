@@ -24,7 +24,7 @@ click each question to expand the answer
     - \- must wait for developer to add new systems
     - \- not theme-able (but as I said, the built in one is good)
     - \- pay only
-    - \+ get this app for free when you join $5 tier RH patreon 😉 
+    - \+ get this app for free when you join $5 tier RH patreon
         - (same price as the theme on the play store)
 - pegasus frontend: (good for a tinkerer)
     - \+ only one that is free and open source
