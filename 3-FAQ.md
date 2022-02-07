@@ -41,6 +41,7 @@ click each question to expand the answer
     - \+ scrape images in the app
     - \- not theme-able
     - \- missing some very popular systems out of the box
-    - \- doesn't detect all filetypes properly 
+    - \- doesn't detect all filetypes properly
+    - \- no sorting options for games
 ---
 </details>
