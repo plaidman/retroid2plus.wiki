@@ -2,7 +2,7 @@ click each question to expand the answer
 
 <details>
 <summary><b><u>
-  Q: what are the pros and cons of each type of frontend
+  Q: What are the pros and cons of each type of frontend?
 </u></b></summary>
 
 - android launcher: (when first starting, learning how the emulators work)
