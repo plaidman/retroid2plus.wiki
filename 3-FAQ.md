@@ -5,7 +5,6 @@ click each question to expand the answer
   Q: what are the pros and cons of each type of frontend
 </u></b></summary>
 
-A: here is a good breakdown of each type
 - android launcher: (when first starting, learning how the emulators work)
     - \+ literally no setup, totally free
     - \- each emulator has a different experience to start a game; no consistency
