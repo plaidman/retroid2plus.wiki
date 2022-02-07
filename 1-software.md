@@ -6,9 +6,9 @@
 |------|--------|------|--------|
 |pokemon mini|pokemini|retroarch|rumble|
 |gameboy/color|gambatte|retroarch|rumble|
-|gameboy advance|mgba|retroarch|rumble/tilt|
+|gameboy advance|mgba|retroarch|rumble, tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
-|nds|drastic|google play|rumble/tilt|
+|nds|drastic|google play|rumble, tilt|
 |nes*|fceumm|retroarch||
 |nes*|mesen|retroarch||
 |snes|snes9x|retroarch||
