@@ -1,36 +1,11 @@
-click each heading to open
+click each heading to expand
 
 <details>
 <summary><b><u>
   pegasus
 </u></b></summary>
 
-- guides:
-    - [video guide](https://www.youtube.com/watch?v=fGWve7YYwGQ)
-    - [written guide](https://basvroegop.nl/pegasus)
-    - [android setup docs](https://pegasus-frontend.org/docs/user-guide/platform-android/)
-    - [metadata options](https://pegasus-frontend.org/docs/user-guide/meta-files/)
-- themes:
-    - https://github.com/plaidman/retromega-next
-    - https://github.com/dragoonDorise/RP-Switch
-    - https://github.com/dragoonDorise/RP-RG351
-    - https://github.com/dragoonDorise/RP-epic-noir
-    - https://github.com/DFOXpro/rp2-pegasus-theme-grid
-- retroarch corrections for aarch64 below
-- remove the last three lines in retroarch (modifying activity history)
-
-```
-am start
-  -n com.retroarch.aarch64/com.retroarch.browser.retroactivity.RetroActivityFuture
-  -e ROM {file.path}
-  -e LIBRETRO /data/data/com.retroarch.aarch64/cores/<CORENAME>_libretro_android.so
-  -e CONFIGFILE /storage/emulated/0/Android/data/com.retroarch.aarch64/files/retroarch.cfg
-  -e IME com.android.inputmethod.latin/.LatinIME
-  -e DATADIR /data/data/com.retroarch.aarch64
-  -e APK /data/app/com.retroarch.aarch64-1/base.apk
-  -e SDCARD /storage/emulated/0
-  -e EXTERNAL /storage/emulated/0/Android/data/com.retroarch.aarch64/files
-```
+[pegasus notes wiki page]()
 ---
 </details>
 
