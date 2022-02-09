@@ -27,7 +27,7 @@
 |psp|ppsspp|google play||
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
-|pc engine|beetle pce fast|retroarch||
+|pc engine|beetle pce|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
 |scumm|standalone|[website](https://www.scummvm.org/downloads) (2.5.1)||
