@@ -24,6 +24,9 @@
 |dreamcast**|flycast|[website](https://flyinghead.github.io/flycast-builds/)|rumble, microphone|
 |------|--------|------|--------|
 |psx|duckstation|google play|rumble|
+|psx|duckstation|retroarch|rumble|
+|psx|swanstation|retroarch|rumble|
+|psx|pcsx-rearmed|retroarch|rumble|
 |psp|ppsspp|google play||
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
