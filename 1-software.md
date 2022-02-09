@@ -23,8 +23,6 @@
 |dreamcast**|redream|google play||
 |dreamcast**|flycast|[website](https://flyinghead.github.io/flycast-builds/)|rumble, microphone|
 |------|--------|------|--------|
-|psx|duckstation|google play|rumble|no longer updated|
-|psx|duckstation|retroarch|rumble|no longer updated|
 |psx|swanstation|retroarch|rumble|
 |psx|pcsx-rearmed|retroarch|rumble|
 |psp|ppsspp|google play||
@@ -52,7 +50,6 @@
 - `redream` plays games fine for the most part, and works directly loading games with pegasus, but it's missing features.
 
 \*** playstation notes
-- `pcsx rearmed` plays full speed without runahead, thanks to improvements in the dynarec. Lower accuracy than the ~stations. 
-- `duckstation standalone`
-- `duckstation RA`
-- `swanstation`
+- `pcsx rearmed` plays full speed even with rewind (but not runahead), thanks to improvements in the dynarec. Lower accuracy than the others (e.g. Parasite Eve 2). 
+- `swanstation` is the continuation of `duckstation`. Plays full speed without rewind nor runahead. Higher accuracy than `pcsx rearmed`. Allows for 2x resolution. Vibration may cause some slowdown.
+- `duckstation` is no longer being developed.
