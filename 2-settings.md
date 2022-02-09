@@ -31,6 +31,7 @@ click each heading to expand
         - hotkey enable: `select`
         - fast forward: `right stick right`
         - rewind: `right stick left`
+        - slow motion (toggle): `right stick down`
         - quit: `R1`
         - load state: `L1`
         - save state: `L2`
