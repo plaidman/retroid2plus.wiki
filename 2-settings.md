@@ -16,46 +16,46 @@ click each heading to expand
 </u></b></summary>
 
 - drivers:
-    - video: gl
-    - menu: glui
+    - video: `gl`
+    - menu: `glui`
 - video:
-    - integer scaling: off
-    - bilinear filter: off
+    - integer scaling: `off`
+    - bilinear filter: `off`
 - input:
-    - aux sensor input: on
-    - haptic feedback: on
+    - aux sensor input: `on`
+    - haptic feedback: `on`
     - menu controls:
-        - swap OK and cancel: off
+        - swap OK and cancel: `off`
     - hotkeys:
-        - confirm quit: on
-        - hotkey enable: select
-        - fast forward: right stick right
-        - rewind: right stick left
-        - quit: R1
-        - load state: L1
-        - save state: L2
+        - confirm quit: `on`
+        - hotkey enable: `select`
+        - fast forward: `right stick right`
+        - rewind: `right stick left`
+        - quit: `R1`
+        - load state: `L1`
+        - save state: `L2`
 - on-screen display:
     - [install these files somewhere](https://github.com/plaidman/retroid2plus/tree/main/retroarch/overlays)
     - on-screen overlay:
         - overlay preset: navigate to one of those .cfg files
-        - opacity: 0.33
+        - opacity: `0.33`
 - user interface:
-    - advanced settings: on
+    - advanced settings: `on`
     - appearance:
-        - color: gruvbox dark
+        - color: `gruvbox dark`
+        - menu scale factor: `.80x`
 - directory:
     - bios
     - file browser
 - core specific options:
     - latency:
-        - runahead: 1 frame
+        - runahead: `1 frame`
     - frame throttle
-        - rewind: 20 frames
+        - rewind: `20 frames`
 - shaders:
     - https://docs.google.com/document/d/12DmacLCtLKdMoQyNDwBm0tOSOb5-vey6BWHL-oG8DrI/edit
     - shader: interpolation > bandlimit-pixel
     - params: smoothness: tweak per system
-    - video filter: grid 2x or 3x for handhelds only
 ---
 </details>
 
@@ -66,7 +66,7 @@ click each heading to expand
 </u></b></summary>
 
 - [community settings](https://github.com/plaidman/retroid2plus/tree/main/gamecube/community%20settings)
-- copy these files into `mmjr-revamp/config`
+- copy these files into `/storage/mmjr-revamp/config`
 ---
 </details>
 
@@ -83,10 +83,10 @@ click each heading to expand
 - simulate block transfer:
     - on for accurate graphics
     - off for speed
-- frame skipping: 1
-- frame skipping type: percent
-- auto frameskip: on
-- system: confirmation button: circle
+- frame skipping: `1`
+- frame skipping type: `percent`
+- auto frameskip: `on`
+- system: confirmation button: `circle`
 ---
 </details>
 
@@ -96,21 +96,21 @@ click each heading to expand
   yaba sanshiro 2
 </u></b></summary>
 
-- bios: built in
-- cartridge: 32 mb dram
-- extend internal memory: on
-- cpu core: new dynamic
-- video core: opengl
-- frame skip: off
-- speed limit: normal
-- filter: none
-- poly generation: triangle
-- rendering res: original
-- aspect ratio: original
-- compute shader: on (off if missing graphics)
-- sound engine: current
-- sound time synch: real time
-- scsp synchronization: 4
+- bios: `built in`
+- cartridge: `32 mb dram`
+- extend internal memory: `on`
+- cpu core: `new dynamic`
+- video core: `opengl`
+- frame skip: `off`
+- speed limit: `normal`
+- filter: `none`
+- poly generation: `triangle`
+- rendering res: `original`
+- aspect ratio: `original`
+- compute shader: `on` (`off` if missing graphics)
+- sound engine: `current`
+- sound time synch: `real time`
+- scsp synchronization: `4`
 ---
 </details>
 
@@ -119,11 +119,22 @@ click each heading to expand
   m64plus fz
 </u></b></summary>
 
-- copy GLideN64-Very-Accurate emulation profile
-- change the following:
+- copy `GLideN64-Very-Accurate` emulation profile
+    - menu -> profiles -> emulation
+    - tap `GLideN64-Very-Accurate` and choose `copy`
+    - give it a recognizable name (e.g. `GVA-retroid`)
+- update your custom emulation profile:
+    - tap on your profile, choose `edit`
     - use faster shaders: on
     - native res factor: 1x
+- set your custom emulation profile as default
+    - menu -> profiles -> select profiles
+    - tap `emulation profile`
+    - choose your profile
 - use fxaa shader to remove jaggies
+    - menu -> settings -> shaders
+    - tap `add`
+    - tap `shader pass 1` and choose `FXAA`
 ---
 </details>
 
