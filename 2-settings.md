@@ -39,6 +39,9 @@ click each heading to expand
     - on-screen overlay:
         - overlay preset: navigate to one of those .cfg files
         - opacity: `0.33`
+    - on-screen notifications:
+        - auto scale widgets: `off`
+        - widget scale override: `0.50x`
 - user interface:
     - advanced settings: `on`
     - appearance:
@@ -143,16 +146,15 @@ click each heading to expand
   flycast standalone
 </u></b></summary>
 
-- make a folder `flycast` in internal storage
-- make a folder `data` inside `flycast`
+- make a folder structure `flycast/data/` in internal storage
 - put bios files in `data`
 - general settings (must use controller navigation)
-    - cable type: vga for most things
+    - cable type: `vga` for most things
         - some games may need a different type (hydro thunder)
-    - home directory: /sdcard/flycast
+    - home directory: `/sdcard/flycast`
     - content locations:
-        - /sdcard/flycast (added automatically)
-        - dreamcast roms directory
+        - `/sdcard/flycast` (added automatically)
+        - your dreamcast roms directory
 - controller settings
     - disable all controller types except `retro station controller`
     - when mapping, be careful because unsetting the `a` button can make it so you can't set any other buttons. follow these steps:
