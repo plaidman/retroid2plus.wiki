@@ -53,9 +53,9 @@ dreamcast notes:
 - `redream` missing rumble and microphone support, and less accurate, but it loads games from frontends, and doesn't have RA overhead.
 
 playstation notes:
-- `swanstation` is the continuation of `duckstation`. Plays full speed without rewind nor runahead. Higher accuracy than `pcsx rearmed`. Allows for 2x resolution. Vibration may cause some slowdown.
-- `duckstation` is no longer being developed.
+- `swanstation` is the continuation of `duckstation`. Allows for 2x resolution and geometry correction. Slower than `pcsx rearmed` but plays full speed without rewind nor runahead. Vibration may cause some slowdown.
 - `pcsx rearmed` plays full speed even with rewind (but not runahead). Lower accuracy than the others (e.g. Parasite Eve 2).
+- `duckstation` is no longer being developed.
 
 snes notes:
 - `bsnes` perfect cycle accuracy, some games may exhibit slowdown, especially with runahead or rewind.
