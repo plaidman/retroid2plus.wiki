@@ -44,19 +44,20 @@
 |doom|delta touch|google play||
 
 nes notes:
-- `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+, when you have runahead and rewind enabled.
-- `fceumm` is full speed on all games, even with overclocking, sprite limit removal, etc - but it doesn't have perfect accuracy. It's probably rare that you'll run into a game with problems but they do exist.
+- `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+ when you have runahead and rewind enabled.
+- `fceumm` slightly less accurate for a few games but it's full speed even with overclocking, sprite limit removal, runahead and rewind.
 
 dreamcast notes:
-- `flycast RA` has higher accuracy but RA doesn't support microphone, so no Seaman. Works well with frontends.
+- `flycast RA` has high accuracy like standalone, but RA doesn't support microphone, so no Seaman. Works well with frontends.
 - `flycast standalone` has higher accuracy and support for rumble AND microphone. Can be finicky with frontends like pegasus/dig.
-- `redream` missing rumble and microphone support, and less accurate, but it loads games from frontends, and doesn't have RA overhead.
+- `redream` missing rumble and microphone support, and is less accurate, but it loads games from frontends, and doesn't have RA overhead.
 
 playstation notes:
 - `swanstation` is the continuation of `duckstation`. Allows for 2x resolution and geometry correction. Slower than `pcsx rearmed` but plays full speed without rewind nor runahead. Vibration may cause some slowdown.
 - `pcsx rearmed` plays full speed even with rewind (but not runahead). Lower accuracy than the others (e.g. Parasite Eve 2).
 - `duckstation` is no longer being developed.
+- `beetle psx hw`
 
 snes notes:
 - `bsnes` perfect cycle accuracy, some games may exhibit slowdown, especially with runahead or rewind.
-- `snes9x-current` slightly less accurate but runs full speed with runahead AND rewind.
+- `snes9x-current` slightly less accurate for a few games but runs full speed with runahead AND rewind.
