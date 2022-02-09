@@ -49,7 +49,7 @@ nes notes:
 
 dreamcast notes:
 - `flycast RA` has higher accuracy but RA doesn't support microphone, so no Seaman. Works well with frontends.
-- `flycast standalone` has higher accuracy and support for rumble AND microphone. Unfortunately I haven't found a good config to make it run games directly with Pegasus.
+- `flycast standalone` has higher accuracy and support for rumble AND microphone. Can be finicky with frontends like pegasus/dig.
 - `redream` missing rumble and microphone support, and less accurate, but it loads games from frontends, and doesn't have RA overhead.
 
 playstation notes:
