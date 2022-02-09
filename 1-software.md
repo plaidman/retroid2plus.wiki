@@ -34,6 +34,7 @@
 |scumm|standalone|[website](https://www.scummvm.org/downloads) (2.5.1)||
 |dos|dosbox-pure|retroarch||
 |------|--------|------|--------|
+|outrun|cannonball|retroarch||
 |flashback|reminiscence|retroarch||
 |metroid 2|a2mr|[website](https://am2r-another-metroid-2-remake.en.uptodown.com/android/download) (v1.5.2)||
 |morrowind|openmw|[github](https://github.com/docent27/openmw-android/releases) (Jan 29th)||
