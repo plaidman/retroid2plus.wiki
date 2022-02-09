@@ -29,9 +29,10 @@ click each heading to expand
     - hotkeys:
         - confirm quit: `on`
         - hotkey enable: `select`
-        - fast forward: `right stick right`
-        - rewind: `right stick left`
+        - fast forward (hold): `right stick right`
         - slow motion (toggle): `right stick down`
+        - rewind: `right stick left`
+        - menu (toggle): `X`
         - quit: `R1`
         - load state: `L1`
         - save state: `L2`
