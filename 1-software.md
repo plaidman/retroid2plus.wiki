@@ -23,7 +23,7 @@
 |32x|picodrive|retroarch||
 |saturn|yaba sanshiro 2|google play||
 |dreamcast*|flycast|retroarch|rumble|
-||flycast|[website](https://flyinghead.github.io/flycast-builds/)|rumble, microphone|
+||flycast|[website](https://flyinghead.github.io/flycast-builds/) (Jan 29th)|rumble, microphone|
 ||redream|google play||
 |------|--------|------|--------|
 |psx*|swanstation|retroarch|rumble|
