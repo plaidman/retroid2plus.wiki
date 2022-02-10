@@ -5,7 +5,8 @@
 |retroarch||[website](https://www.retroarch.com/?page=platforms) (1.10.0)||
 |------|--------|------|--------|
 |pokemon mini|pokemini|retroarch|rumble|
-|gameboy/color|gambatte|retroarch|rumble|
+|gameboy/color*|gambatte|retroarch|rumble|
+||sameboy|retroarch|rumble|
 |gameboy advance|mgba|retroarch|rumble, tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
 |nds|drastic|google play|rumble, tilt|
@@ -55,9 +56,12 @@ dreamcast notes:
 playstation notes:
 - `swanstation` is the continuation of `duckstation`. Allows for 2x resolution and geometry correction. Slower than `pcsx rearmed` but plays full speed without rewind nor runahead. Vibration may cause some slowdown.
 - `pcsx rearmed` plays full speed even with rewind (but not runahead). Lower accuracy than the others (e.g. Parasite Eve 2).
-- `duckstation` is no longer being developed.
-- `beetle psx hw`
+- `duckstation` is now closed source and is no longer being developed.
 
 snes notes:
 - `bsnes` perfect cycle accuracy, some games may exhibit slowdown, especially with runahead or rewind.
 - `snes9x-current` slightly less accurate for a few games but runs full speed with runahead AND rewind.
+
+gameboy notes:
+- `sameboy`
+- `gambatte`
