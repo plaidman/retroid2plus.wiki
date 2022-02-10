@@ -44,6 +44,8 @@
 |quake|quad touch|google play||
 |doom|delta touch|google play||
 
+---
+
 nes notes:
 - `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+ when you have runahead and rewind enabled.
 - `fceumm` slightly less accurate for a few games but it's full speed even with overclocking, sprite limit removal, runahead and rewind.
