@@ -10,8 +10,8 @@
 |gameboy advance|mgba|retroarch|rumble, tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
 |nds|drastic|google play|rumble, tilt|
-|nes*|mesen|retroarch||
-||fceumm|retroarch||
+|nes*|fceumm|retroarch||
+||mesen|retroarch||
 |snes*|snes9x|retroarch||
 ||bsnes|retroarch||
 |n64|m64plus fz|google play|rumble|
@@ -63,5 +63,5 @@ snes notes:
 - `snes9x-current` slightly less accurate for a few games but runs full speed with runahead AND rewind.
 
 gameboy notes:
-- `sameboy`
-- `gambatte`
+- `sameboy` more accurate of the two by a small margin, same device link emulation
+- `gambatte` more palette options, network link cable connection, better color correction, interframe blending
