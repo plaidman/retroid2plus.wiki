@@ -47,8 +47,8 @@
 ---
 
 nes notes:
-- `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+ when you have runahead and rewind enabled.
 - `fceumm` slightly less accurate for a few games but it's full speed even with overclocking, sprite limit removal, runahead and rewind.
+- `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+ when you have runahead and rewind enabled.
 
 dreamcast notes:
 - `flycast RA` has high accuracy like standalone, but RA doesn't support microphone, so no Seaman. Works well with frontends.
@@ -61,9 +61,9 @@ playstation notes:
 - `duckstation` is now closed source and is no longer being developed.
 
 snes notes:
-- `bsnes` perfect cycle accuracy, some games may exhibit slowdown, especially with runahead or rewind.
 - `snes9x-current` slightly less accurate for a few games but runs full speed with runahead AND rewind.
+- `bsnes` perfect cycle accuracy, some games may exhibit slowdown, especially with runahead or rewind.
 
 gameboy notes:
-- `sameboy` more accurate of the two by a small margin, same device link emulation
 - `gambatte` more palette options, network link cable connection, better color correction, interframe blending
+- `sameboy` more accurate of the two by a small margin, same device link emulation
