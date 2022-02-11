@@ -56,7 +56,7 @@ click each heading to expand
     - latency:
         - runahead: `1 frame`
     - frame throttle
-        - rewind: `20 frames`
+        - rewind: `12 frames`
 - shaders:
     - https://docs.google.com/document/d/12DmacLCtLKdMoQyNDwBm0tOSOb5-vey6BWHL-oG8DrI/edit
     - shader: interpolation > bandlimit-pixel
