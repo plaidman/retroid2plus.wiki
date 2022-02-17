@@ -31,9 +31,12 @@
 |psp|ppsspp|google play||
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
+|atomiswave*|flycast|retroarch||
+||flycast|website||
 |pc engine|beetle pce|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
+|lynx|handy|retroarch||
 |scumm|standalone|[website](https://www.scummvm.org/downloads) (2.5.1)||
 |dos|dosbox-pure|retroarch||
 |------|--------|------|--------|
@@ -50,10 +53,10 @@ nes notes:
 - `fceumm` slightly less accurate for a few games but it's full speed even with overclocking, sprite limit removal, runahead and rewind.
 - `mesen` is cycle accurate, for perfect accuracy, but some games (e.g. Kirby's Adventure) run less than full speed on RP2+ when you have runahead and rewind enabled.
 
-dreamcast notes:
+dreamcast/atomiswave notes:
 - `flycast RA` has high accuracy like standalone, but RA doesn't support microphone, so no Seaman. Works well with frontends.
 - `flycast standalone` has higher accuracy and support for rumble AND microphone. Can be finicky with frontends like pegasus/dig.
-- `redream` missing rumble and microphone support, and is less accurate, but it loads games from frontends, and doesn't have RA overhead.
+- `redream` missing rumble and microphone support, and is less accurate, but it loads games from frontends, and doesn't have RA overhead. Redream does not support atomiswave.
 
 playstation notes:
 - `swanstation` is the continuation of `duckstation`. Allows for 2x resolution and geometry correction. Slower than `pcsx rearmed` but plays full speed without rewind nor runahead. Vibration may cause some slowdown.
