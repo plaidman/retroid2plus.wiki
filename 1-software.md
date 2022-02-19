@@ -26,7 +26,8 @@
 ||flycast|[website](https://flyinghead.github.io/flycast-builds/) (Jan 29th)|rumble, microphone|
 ||redream|google play||
 |------|--------|------|--------|
-|psx*|swanstation|retroarch|rumble|
+|psx*|duckstation|google play|rumble|
+||swanstation|retroarch|rumble|
 ||pcsx-rearmed|retroarch|rumble|
 |psp|ppsspp|google play||
 |------|--------|------|--------|
@@ -59,9 +60,9 @@ dreamcast/atomiswave notes:
 - `redream` missing rumble and microphone support, and is less accurate, but it loads games from frontends, and doesn't have RA overhead. Redream does not support atomiswave.
 
 playstation notes:
+- `duckstation` is now closed source but is still being developed for Android, according to the dev. May have better performance than swanstation and no vibration slowdown.
 - `swanstation` is the continuation of `duckstation`. Allows for 2x resolution and geometry correction. Slower than `pcsx rearmed` but plays full speed without rewind nor runahead. Vibration may cause some slowdown.
 - `pcsx rearmed` plays full speed even with rewind (but not runahead). Lower accuracy than the others (e.g. Parasite Eve 2).
-- `duckstation` is now closed source and is no longer being developed.
 
 snes notes:
 - `snes9x-current` slightly less accurate for a few games but runs full speed with runahead AND rewind.
