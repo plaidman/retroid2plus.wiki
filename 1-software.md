@@ -58,7 +58,7 @@ nes notes:
 
 dreamcast/atomiswave notes:
 - `flycast RA` has high accuracy like standalone, but RA doesn't support microphone, so no Seaman. Works well with frontends.
-- `flycast standalone` has higher accuracy and support for rumble AND microphone. Can be finicky with frontends like pegasus/dig.
+- `flycast standalone` has higher accuracy than redream, and support for rumble AND microphone. Can be finicky with frontends like pegasus or dig.
 - `redream` missing rumble and microphone support, and is less accurate, but it loads games from frontends, and doesn't have RA overhead. Redream does not support atomiswave.
 
 playstation notes:
