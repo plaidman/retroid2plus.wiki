@@ -72,4 +72,4 @@ snes notes:
 
 gameboy notes:
 - `gambatte` more palette options, network link cable connection, better color correction, interframe blending
-- `sameboy` more accurate of the two by a small margin, same device link emulation
+- `sameboy` slightly more accurate for a few games, and has same-device link emulation
