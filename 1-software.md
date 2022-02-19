@@ -1,3 +1,5 @@
+This software has been tested by me. In the case where the software must manually be updated from a website, the dates listed are the ones I have personally tested. There may be later versions available.
+
 |system|software|source|features|
 |------|--------|------|--------|
 |frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (stable - Dec 13th)||
