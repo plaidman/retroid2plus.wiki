@@ -11,7 +11,7 @@ This software has been tested by me. In the case where the software must manuall
 ||sameboy|retroarch|rumble|
 |gameboy advance|mgba|retroarch|rumble, tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
-|nds|drastic|google play|rumble, tilt|
+|nds|drastic|[github](https://github.com/plaidman/retroid2plus/tree/main/drastic)|rumble, tilt|
 |nes*|fceumm|retroarch||
 ||mesen|retroarch||
 |snes*|snes9x|retroarch||
