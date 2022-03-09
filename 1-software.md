@@ -4,7 +4,7 @@ This software has been tested by me. In the case where the software must manuall
 |------|--------|------|--------|
 |frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (stable - Feb 23rd)||
 |file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/)|auto update notification|
-||fx file explorer|google play|web file management|
+||fx file explorer|google play|in-browser file management|
 |retroarch|retroarch|[website](https://www.retroarch.com/?page=platforms) (1.10.1)||
 |------|--------|------|--------|
 |pokemon mini|pokemini|retroarch|rumble|
