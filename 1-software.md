@@ -2,9 +2,9 @@ This software has been tested by me. In the case where the software must manuall
 
 |system|software|source|features|
 |------|--------|------|--------|
-|frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (stable - Dec 13th)||
-|file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/) (Feb 5th)|auto update notification|
-|retroarch||[website](https://www.retroarch.com/?page=platforms) (1.10.0)||
+|frontend|pegasus|[website](https://pegasus-frontend.org/#downloads) (stable - Feb 23rd)||
+|file browser|mixplorer|[apkmirror](https://www.apkmirror.com/apk/hootan-parsa/mixplorer-hootanparsa/)|auto update notification|
+|retroarch||[website](https://www.retroarch.com/?page=platforms) (1.10.1)||
 |------|--------|------|--------|
 |pokemon mini|pokemini|retroarch|rumble|
 |gameboy/color*|gambatte|retroarch|rumble|
@@ -25,7 +25,7 @@ This software has been tested by me. In the case where the software must manuall
 |32x|picodrive|retroarch||
 |saturn|yaba sanshiro 2|google play||
 |dreamcast*|flycast|retroarch|rumble|
-||flycast|[website](https://flyinghead.github.io/flycast-builds/) (Jan 29th)|rumble, microphone|
+||flycast|[website](https://flyinghead.github.io/flycast-builds/) (Mar 7th)|rumble, microphone|
 ||redream|google play||
 |------|--------|------|--------|
 |psx*|duckstation|google play|rumble|
