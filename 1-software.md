@@ -36,7 +36,7 @@ This software has been tested by me. In the case where the software must manuall
 |------|--------|------|--------|
 |arcade|final burn neo|retroarch||
 |atomiswave*|flycast|retroarch||
-||flycast|website||
+||flycast|website (above)||
 |pc engine|beetle pce|retroarch||
 |ngp/color|race|retroarch||
 |wswan/color|beetle cygne|retroarch||
