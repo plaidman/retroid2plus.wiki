@@ -9,7 +9,7 @@ This software has been tested by me. In the case where the software must manuall
 |------|--------|------|--------|
 |pokemon mini|pokemini|retroarch|rumble|
 |gameboy/color*|gambatte|retroarch|rumble|
-||sameboy|retroarch|rumble|
+||sameboy|retroarch|rumble, same-device link|
 |gameboy advance|mgba|retroarch|rumble, tilt|
 |virtual boy|beetle vb|retroarch|3d anaglyph|
 |nds|drastic|google play|rumble, tilt|
