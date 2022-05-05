@@ -67,17 +67,6 @@ click each heading to expand
 
 <details>
 <summary><b><u>
-  dolphin
-</u></b></summary>
-
-- [community settings](https://github.com/plaidman/retroid2plus/tree/main/gamecube/community%20settings)
-- copy these files into `/storage/mmjr-revamp/config`
----
-</details>
-
-
-<details>
-<summary><b><u>
   ppsspp
 </u></b></summary>
 
@@ -166,7 +155,7 @@ click each heading to expand
         - set `x` to `y` on the gamepad
         - set `y` to `x` on the gamepad
 - NOTES:
-    - flycast doesn't seem to work well with a frontend like pegasus. it's better to launch the emulator and the game
+    - flycast standalone doesn't seem to work well with a frontend like pegasus. it's better to launch the emulator and then choose a game
     - flycast standalone is the only one with microphone support, so it's required to play games like Seaman.
   
 ---
