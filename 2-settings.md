@@ -129,6 +129,7 @@ click each heading to expand
     - menu -> settings -> shaders
     - tap `add`
     - tap `shader pass 1` and choose `FXAA`
+- [additional settings for specific games](https://www.reddit.com/r/EmulationOnAndroid/comments/pp3uxi/some_tips_for_optimizing_mupen64_fz_for_nintendo/):
 ---
 </details>
 
