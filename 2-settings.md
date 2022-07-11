@@ -61,6 +61,9 @@ click each heading to expand
     - https://docs.google.com/document/d/12DmacLCtLKdMoQyNDwBm0tOSOb5-vey6BWHL-oG8DrI/edit
     - shader: interpolation > bandlimit-pixel
     - params: smoothness: tweak per system
+    - [here](https://forums.libretro.com/t/new-crt-shader-from-guest-crt-guest-advanced-updates/25444/1) is a good CRT shader
+        - it isn't included in RA because it's still under development
+        - sadly RP2+ screen resolution is too low to take advantage but I'm linking it here so I can use it on other things
 ---
 </details>
 
